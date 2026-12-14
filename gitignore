@@ -1,0 +1,63 @@
+# ── Data ─────────────────────────────────────────────
+# Raw Kaggle CSVs are large (users.csv ≈ 1.9 M rows): download them instead (see README).
+# If you do want to version them, remove these lines and use Git LFS for files > 100 MB.
+datasets/
+data/
+*.csv
+*.zip
+
+# Generated artefacts (models, exports, figures)
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.feather
+*.h5
+outputs/
+figures/
+
+# ── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+venvIA/
+env/
+ENV/
+.python-version
+
+# ── Jupyter ──────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ── Tools / caches ───────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Kaggle API credentials — never commit
+kaggle.json
+.kaggle/
+
+# Secrets
+.env
+.env.*
+
+# ── IDE / OS ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
